@@ -1,0 +1,1281 @@
+{
+  "banks" : [
+    {
+      "id" : "alinma",
+      "names" : {
+        "ar" : "الإنماء",
+        "en" : "Alinma"
+      },
+      "senderIDs" : [
+        "alinma"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "alrajhi",
+      "names" : {
+        "ar" : "الراجحي",
+        "en" : "Al Rajhi"
+      },
+      "senderIDs" : [
+        "AlRajhiBank"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "snb",
+      "names" : {
+        "ar" : "الأهلي",
+        "en" : "SNB"
+      },
+      "senderIDs" : [
+        "SNB-AlAhli"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "riyad-bank",
+      "names" : {
+        "ar" : "الرياض",
+        "en" : "Riyad Bank"
+      },
+      "senderIDs" : [
+        "RiyadBank"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "aljazira",
+      "names" : {
+        "ar" : "الجزيرة",
+        "en" : "Aljazira"
+      },
+      "senderIDs" : [
+        "Jazira Bank"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "saib",
+      "names" : {
+        "ar" : "السعودي للاستثمار",
+        "en" : "SAIB"
+      },
+      "senderIDs" : [
+        "SIB",
+        "SAIB"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "sab",
+      "names" : {
+        "ar" : "الأول",
+        "en" : "SAB"
+      },
+      "senderIDs" : [
+        "SAB"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "albilad",
+      "names" : {
+        "ar" : "البلاد",
+        "en" : "Albilad"
+      },
+      "senderIDs" : [
+        "BankAlbilad"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "bsf",
+      "names" : {
+        "ar" : "السعودي الفرنسي",
+        "en" : "BSF"
+      },
+      "senderIDs" : [
+        "BSF"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "anb",
+      "names" : {
+        "ar" : "العربي",
+        "en" : "anb"
+      },
+      "senderIDs" : [
+        "anb"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "meem",
+      "names" : {
+        "ar" : "ميم",
+        "en" : "meem"
+      },
+      "senderIDs" : [
+        "meemKSA"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "stc-bank",
+      "names" : {
+        "ar" : "STC bank",
+        "en" : "STC bank"
+      },
+      "senderIDs" : [
+        "STC Bank"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "d360",
+      "names" : {
+        "ar" : "D360",
+        "en" : "D360"
+      },
+      "senderIDs" : [
+        "D360 Bank"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "vision-bank",
+      "names" : {
+        "ar" : "فيجن",
+        "en" : "Vision Bank"
+      },
+      "senderIDs" : [
+        "Vision Bank"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "urpay",
+      "names" : {
+        "ar" : "urpay",
+        "en" : "urpay"
+      },
+      "senderIDs" : [
+        "urpay"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "alinma-pay",
+      "names" : {
+        "ar" : "alinma pay",
+        "en" : "alinma pay"
+      },
+      "senderIDs" : [
+        "AlinmaPay"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "mobily-pay",
+      "names" : {
+        "ar" : "mobily pay",
+        "en" : "mobily pay"
+      },
+      "senderIDs" : [
+        "Mobily Pay"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "barq",
+      "names" : {
+        "ar" : "برق",
+        "en" : "barq"
+      },
+      "senderIDs" : [
+        "barq app"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "tikmo",
+      "names" : {
+        "ar" : "تيكمو",
+        "en" : "tiqmo"
+      },
+      "senderIDs" : [
+        "tiqmo"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "neo",
+      "names" : {
+        "ar" : "نيو",
+        "en" : "NEO"
+      },
+      "senderIDs" : [
+        "NEO"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "neera",
+      "names" : {
+        "ar" : "نيرا",
+        "en" : "nera"
+      },
+      "senderIDs" : [
+        "nera"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "enjaz",
+      "names" : {
+        "ar" : "انجاز",
+        "en" : "Enjaz"
+      },
+      "senderIDs" : [
+        "Enjaz",
+        "BankAlbilad"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "tweeq",
+      "names" : {
+        "ar" : "طويق",
+        "en" : "Tweeq"
+      },
+      "senderIDs" : [
+        "Tweeq"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "riyad-pay",
+      "names" : {
+        "ar" : "Riyad Pay",
+        "en" : "Riyad Pay"
+      },
+      "senderIDs" : [
+        "RiyadPay"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "loop",
+      "names" : {
+        "ar" : "لووب",
+        "en" : "Loop"
+      },
+      "senderIDs" : [
+        "Loop"
+      ],
+      "signatures" : [
+
+      ]
+    },
+    {
+      "id" : "iz",
+      "names" : {
+        "ar" : "عز",
+        "en" : "iz"
+      },
+      "senderIDs" : [
+        "iz"
+      ],
+      "signatures" : [
+
+      ]
+    }
+  ],
+  "reader" : 12,
+  "samples" : [
+    {
+      "expected" : {
+        "account" : "6170",
+        "amount" : "1500",
+        "counterparty" : "Drahim",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-11-20T14:11:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alrajhi.transferIn.1",
+      "message" : "حوالة داخلية\nمبلغ:SR 1500\nالى:6170\nمن:Drahim\n26/11/20 17:11",
+      "receivedAt" : "2026-11-20T14:11:06Z"
+    },
+    {
+      "expected" : {
+        "account" : "6170",
+        "amount" : "6700",
+        "counterparty" : "حوالة بين حساباتك",
+        "counterpartyAccount" : "6121",
+        "currency" : "SAR",
+        "kind" : "transferOut",
+        "occurredAt" : "2026-11-20T14:25:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alrajhi.transferOut.1",
+      "message" : "حوالة بين حساباتك\nمبلغ:SR 6700\nمن:6170\nالى:6121\n26/11/20 17:25",
+      "receivedAt" : "2026-11-20T14:24:56Z"
+    },
+    {
+      "expected" : {
+        "account" : "4229",
+        "amount" : "6000",
+        "counterparty" : "اضافة باستخدام آبل باى",
+        "counterpartyAccount" : "1806",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-11-20T14:28:03Z",
+        "outcome" : "transaction"
+      },
+      "format" : "d360.transferIn.1",
+      "message" : "اضافة باستخدام آبل باى\n‏مبلغ:SAR 6000‏\n‏بطاقة:*4229 - mada‏\n‏إلى:*1806‏\n‏في:20/11/2026 17:28:03‏",
+      "receivedAt" : "2026-11-20T14:28:06Z"
+    },
+    {
+      "expected" : {
+        "outcome" : "ignored:declined"
+      },
+      "format" : "alinma.declined.1",
+      "message" : "رصيد البطاقة *5756 لا يكفي لإتمام مشترياتك \nمبلغ: SAR 1,000\nمن: MYSR(D360\nفي: 2026/11/20\nالرصيد المتاح : 0",
+      "receivedAt" : "2026-11-20T14:16:42Z"
+    },
+    {
+      "expected" : {
+        "account" : "1806",
+        "amount" : "6000",
+        "counterparty" : "KHALID S ALOM****",
+        "counterpartyAccount" : "6233",
+        "currency" : "SAR",
+        "kind" : "transferOut",
+        "occurredAt" : "2026-11-20T18:47:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "d360.transferOut.1",
+      "message" : "حوالة محلية صادرة\n ‏من : ****1806‏\n‏مبلغ: SAR 6,000.00‏\n‏إلى: KHALID S ALOM****‏\n‏الحساب: ****6233 - AL INMA BANK‏\n‏في: 2026-11-20 21:47‏",
+      "receivedAt" : "2026-11-20T18:48:01Z"
+    },
+    {
+      "expected" : {
+        "account" : "6233",
+        "amount" : "4000",
+        "counterparty" : "خالد سعد",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-11-20T18:48:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.transferIn.1",
+      "message" : "حوالة واردة محلية\nمبلغ 4,000 SAR\nمن خالد سعد *\nحساب *6233\nفي 21:48 26-11-21",
+      "receivedAt" : "2026-11-20T18:48:21Z"
+    },
+    {
+      "expected" : {
+        "account" : "6233",
+        "amount" : "4000",
+        "balance" : "7890.52",
+        "counterpartyAccount" : "2494",
+        "currency" : "SAR",
+        "kind" : "cardPayment",
+        "merchant" : "سداد البطاقة الائتمانية",
+        "occurredAt" : "2026-11-20T18:54:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.cardPayment.1",
+      "message" : "تم سداد البطاقة الائتمانية **2494\nمبلغ 4,000 SAR\nحساب **6233\nفي 2026-11-20 21:54 \nحد الصرف المتبقي 7,890.52 SAR",
+      "receivedAt" : "2026-11-20T18:55:02Z"
+    },
+    {
+      "expected" : {
+        "account" : "6121",
+        "amount" : "500",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "محفظة التقنية",
+        "occurredAt" : "2026-11-21T11:59:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alrajhi.purchase.1",
+      "message" : "تحويل الى حساب دراهم\nمن:6121\nمبلغ:SR 500\nالى:محفظة التقنية\n26/11/21 14:59",
+      "receivedAt" : "2026-11-21T11:58:55Z"
+    },
+    {
+      "expected" : {
+        "amount" : "4",
+        "balance" : "9074",
+        "card" : "9498",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "EHSAN",
+        "occurredAt" : "2026-11-22T02:29:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "albilad.purchase.1",
+      "message" : "مشتريات إنترنت\nبطاقة: **9498; الإئتمانية, \nمبلغ: 4.00 SAR\nرقم الحساب: xx035\nلدى: EHSAN\nرصيد: 9074.00 SAR\nفي: : 22/11/26 5:29",
+      "receivedAt" : "2026-11-22T04:45:30Z"
+    },
+    {
+      "expected" : {
+        "amount" : "16",
+        "balance" : "7757.57",
+        "card" : "2494",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "SA/SASCO",
+        "occurredAt" : "2026-11-21T12:35:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.purchase.1",
+      "message" : "شراء إنترنت ApplePay\nبـ 16 SAR\nبطاقة ائتمانية *2494\nلدى SA/SASCO\nفي 15:35 26-11-21\nرصيد 7,757.57",
+      "receivedAt" : "2026-11-21T12:35:12Z"
+    },
+    {
+      "expected" : {
+        "amount" : "10",
+        "balance" : "8616.91",
+        "card" : "2494",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "SA /Noura Fahd",
+        "occurredAt" : "2026-11-21T12:53:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.purchase.2",
+      "message" : "شراء POS-ApplePay\nبـ SAR 10.00\nبطاقة ائتمانية *2494\nلدى SA /Noura Fahd *\nفي 26-11-21 15:53\nالرصيد 8,616.91",
+      "receivedAt" : "2026-11-21T12:53:15Z"
+    },
+    {
+      "expected" : {
+        "account" : "5756",
+        "amount" : "18",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "laundry al*",
+        "occurredAt" : "2026-11-21T13:16:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.purchase.3",
+      "message" : "شراء عبر نقاط بيع SAR 18\nبطاقة 5756* مدى- ApplePay\nمن laundry al*\nفي 16:16 26-11-21",
+      "receivedAt" : "2026-11-21T13:16:34Z"
+    },
+    {
+      "expected" : {
+        "amount" : "36",
+        "balance" : "4318.65",
+        "card" : "2494",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "SA /ALNAKHEEL M*",
+        "occurredAt" : "2026-11-21T13:37:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.purchase.4",
+      "message" : "شراء POS-ApplePay\nبـ SAR 36.00\nبطاقة ائتمانية *2494\nلدى SA /ALNAKHEEL M*\nفي 26-11-21 16:37\nالرصيد 4,318.65",
+      "receivedAt" : "2026-11-21T13:38:01Z"
+    },
+    {
+      "expected" : {
+        "amount" : "77",
+        "balance" : "9735.76",
+        "card" : "2494",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "SA /COFFEE HOU*",
+        "occurredAt" : "2026-11-23T15:30:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.purchase.4",
+      "message" : "شراء POS-ApplePay\nبـ SAR 77.00\nبطاقة ائتمانية *2494\nلدى SA /COFFEE HOU*\nفي 26-11-23 18:30\nالرصيد 9,735.76",
+      "receivedAt" : "2026-11-23T15:30:40Z"
+    },
+    {
+      "expected" : {
+        "account" : "6121",
+        "amount" : "1000",
+        "card" : "4229",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "MYSR(D360",
+        "occurredAt" : "2026-11-23T13:30:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alrajhi.purchase.2",
+      "message" : "شراء انترنت بـSR 1000 \nعبر4229;مدى-ابل باي\nمن6121\nلـMYSR(D360\n؜23/11/26 16:30",
+      "receivedAt" : "2026-11-23T13:30:11Z"
+    },
+    {
+      "expected" : {
+        "amount" : "5",
+        "balance" : "3",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "JoodEskan",
+        "occurredAt" : "2026-11-25T19:41:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "barq.purchase.1",
+      "message" : "شراء إنترنت\nفيزا5.00 SAR\nرصيد3.00\nلدىJoodEskan\n2026-11-25 22:41",
+      "receivedAt" : "2026-11-25T19:42:01Z"
+    },
+    {
+      "expected" : {
+        "account" : "6233",
+        "amount" : "500",
+        "card" : "5756",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "barq",
+        "occurredAt" : "2026-11-27T11:36:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.purchase.6",
+      "message" : "شراء إنترنت\nمبلغ 500 SAR\nبطاقة 5756* مدى-ApplePay\nحساب *6233\nمن barq\nفي 14:36 26-11-27",
+      "receivedAt" : "2026-11-27T11:36:04Z"
+    },
+    {
+      "expected" : {
+        "account" : "5756",
+        "amount" : "500",
+        "counterparty" : "إضافة اموال",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-11-27T11:36:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "barq.transferIn.1",
+      "message" : "إضافة اموال \n 500.0 SAR\nالبطاقة: **5756 , ابل باي \n2026-11-27 14:36",
+      "receivedAt" : "2026-11-27T11:36:11Z"
+    },
+    {
+      "expected" : {
+        "account" : "2122",
+        "amount" : "600",
+        "counterparty" : "حوالة صادرة محلية",
+        "currency" : "SAR",
+        "kind" : "transferOut",
+        "occurredAt" : "2026-11-27T11:36:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "barq.transferOut.1",
+      "message" : "حوالة صادرة محلية\nمبلغ600.00SAR\nرسوم0.00SAR\nلحساب2122\n2026-11-27 14:36",
+      "receivedAt" : "2026-11-27T11:36:56Z"
+    },
+    {
+      "expected" : {
+        "account" : "3036",
+        "amount" : "800",
+        "counterparty" : "شركة براق",
+        "counterpartyAccount" : "2122",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-11-27T11:36:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "anb.transferIn.1",
+      "message" : "حوالة واردة: من شركة براق\nمن:***3036\nمبلغ:800 SAR\nإلى:***2122\nفي:27-11-26 14:36",
+      "receivedAt" : "2026-11-27T11:37:07Z"
+    },
+    {
+      "expected" : {
+        "account" : "2122",
+        "amount" : "600",
+        "currency" : "SAR",
+        "kind" : "withdrawal",
+        "merchant" : "سحب: نقدي طارئ",
+        "occurredAt" : "2026-11-27T11:39:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "anb.withdrawal.1",
+      "message" : "سحب: نقدي طارئ صراف الي\nرقم امر السحب: 629***\nمن: 2122***\nمبلغ: 600.00 ريال\nفي: 27-11-26 14:39",
+      "receivedAt" : "2026-11-27T11:39:41Z"
+    },
+    {
+      "expected" : {
+        "account" : "6121",
+        "amount" : "5030",
+        "counterparty" : "سعد العمري",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-12-01T05:14:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alrajhi.transferIn.2",
+      "message" : "حوالة داخلية واردة بـSR 5030\nلـ6121\nمن2416;سعد العمري\n26/12/1 08:14",
+      "receivedAt" : "2026-12-01T05:13:36Z"
+    },
+    {
+      "expected" : {
+        "account" : "1806",
+        "amount" : "140",
+        "counterparty" : "خالد سعد العمري",
+        "counterpartyAccount" : "3951",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-12-01T05:29:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "albilad.transferIn.1",
+      "message" : "حوالة واردة محلية\nعبر:DBAK\nمن:خالد سعد العمري\nمن حساب:1806\nإلى:3951\nمبلغ:140 SAR\nفي:1/12/26 08:29",
+      "receivedAt" : "2026-12-01T05:29:26Z"
+    },
+    {
+      "expected" : {
+        "amount" : "8",
+        "balance" : "2778.62",
+        "card" : "8720",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "BAKERY ALJ*",
+        "occurredAt" : "2026-12-01T05:31:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.purchase.7",
+      "message" : "شراء POS\\SamsungPay بـ SAR 8\nبطاقة *8720\nمن BAKERY ALJ*\nفي 26-12-01 08:31\nرصيد SAR 2,778.62",
+      "receivedAt" : "2026-12-01T05:31:59Z"
+    },
+    {
+      "expected" : {
+        "amount" : "300",
+        "currency" : "SAR",
+        "kind" : "governmentPayment",
+        "merchant" : "تجديد رخصة سير المركبة",
+        "occurredAt" : "2026-12-01T06:05:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.governmentPayment.1",
+      "message" : "تجديد رخصة سير المركبة المركبات\nمبلغ 300.0 SAR \nفي 26-12-01 09:05",
+      "receivedAt" : "2026-12-01T06:05:47Z"
+    },
+    {
+      "expected" : {
+        "account" : "2280",
+        "amount" : "90",
+        "counterparty" : "تحويل بين حساباتك",
+        "counterpartyAccount" : "1806",
+        "currency" : "SAR",
+        "kind" : "transferOut",
+        "occurredAt" : "2026-12-01T05:24:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "d360.transferOut.2",
+      "message" : "تحويل بين حساباتك\n‏من: *2280‏\n‏المبلغ: 90.00 ريال\n‏إلى: *1806‏\n‏في: 2026-12-01  08:24‏",
+      "receivedAt" : "2026-12-01T05:50:32Z"
+    },
+    {
+      "expected" : {
+        "account" : "1806",
+        "amount" : "940",
+        "counterparty" : "KHALID S ALOM****",
+        "counterpartyAccount" : "3951",
+        "currency" : "SAR",
+        "kind" : "transferOut",
+        "occurredAt" : "2026-12-01T05:29:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "d360.transferOut.3",
+      "message" : "حوالة محلية صادرة\n ‏من : ****1806‏\n‏مبلغ: SAR 940.00‏\n‏إلى: KHALID S ALOM****‏\n‏الحساب: ****3951 - BANK AL BILAD‏\n‏في: 2026-12-01 08:29‏",
+      "receivedAt" : "2026-12-01T05:29:30Z"
+    },
+    {
+      "expected" : {
+        "account" : "9210",
+        "amount" : "699.6",
+        "counterparty" : "KHALID ALOMARI",
+        "counterpartyAccount" : "5441",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-12-01T14:42:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "neo.transferIn.1",
+      "message" : "حوالة واردة محلية\nإيداع في حساب: 5441*\nالقيمة: 699.60 SAR\nمن: KHALID ALOMARI\nمصرف ARAB NATIONAL BANK\nمن حساب *9210\nفي 01/12/26 17:42\nالرقم مرجعي: 20261201SAARNBARNB1B82454630155704",
+      "receivedAt" : "2026-12-01T14:42:19Z"
+    },
+    {
+      "expected" : {
+        "account" : "5441",
+        "amount" : "673.2",
+        "balance" : "673.2",
+        "counterpartyAccount" : "5288",
+        "currency" : "SAR",
+        "kind" : "cardPayment",
+        "occurredAt" : "2026-12-01T14:44:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "neo.cardPayment.1",
+      "message" : "سداد بطاقة مسبقة الدفع\nمن حساب ‬‪*5441\nالى بطاقة ‬‪**5288\nمبلغ ‬‪673.20 ‬‪SAR\nفي ‬‪01/12/26 ‬‪17:44\nالرصيد المتبقي ‬‪673.20 ‬‪SAR",
+      "receivedAt" : "2026-12-01T14:44:52Z"
+    },
+    {
+      "expected" : {
+        "amount" : "513.1",
+        "balance" : "938",
+        "card" : "5288",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "STC",
+        "occurredAt" : "2026-12-01T14:46:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "neo.purchase.1",
+      "message" : "شراء إنترنت ‬‪(Apple Pay)\nمبلغ ‬‪513.10 ‬‪SAR \nبطاقة ‬‪مسبقة الدفع **5288 \nمن ‬‪STC \nالتاريخ ‬‪01/12/26 ‬‪17:46 \nالرصيد المتبقي ‬‪938.00 ‬‪SAR",
+      "receivedAt" : "2026-12-01T14:46:29Z"
+    },
+    {
+      "expected" : {
+        "amount" : "426",
+        "balance" : "0",
+        "card" : "5288",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "EFAA",
+        "occurredAt" : "2026-12-01T15:01:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "neo.purchase.2",
+      "message" : "شراء إنترنت ‬‪ \nمبلغ ‬‪426.00 ‬‪SAR \nبطاقة ‬‪مسبقة الدفع **5288 \nمن ‬‪EFAA \nالتاريخ ‬‪01/12/26 ‬‪18:01 \nالرصيد المتبقي ‬‪0.00 ‬‪SAR",
+      "receivedAt" : "2026-12-01T15:01:30Z"
+    },
+    {
+      "expected" : {
+        "account" : "6233",
+        "amount" : "2809",
+        "currency" : "SAR",
+        "kind" : "salary",
+        "merchant" : "إيداع الراتب",
+        "occurredAt" : "2026-12-02T06:14:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.salary.1",
+      "message" : "تم إيداع الراتب\nمبلغ SAR 2809\nلـ حساب **6233\nفي 09:14 12-02-2026",
+      "receivedAt" : "2026-12-02T06:14:53Z"
+    },
+    {
+      "expected" : {
+        "account" : "7925",
+        "amount" : "100",
+        "counterparty" : "SALEH ALOMARI",
+        "currency" : "SAR",
+        "kind" : "transferOut",
+        "occurredAt" : "2026-12-02T11:36:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma.transferOut.1",
+      "message" : "حوالة صادرة داخلية\nمبلغ 100.00 ريال\nلـ SALEH ALOMARI\nلحساب *7925\nفي 26-12-02 14:36",
+      "receivedAt" : "2026-12-02T11:36:50Z"
+    },
+    {
+      "expected" : {
+        "account" : "1806",
+        "amount" : "7600",
+        "counterparty" : "خالد سعد العمري",
+        "counterpartyAccount" : "6121",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-12-02T11:41:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alrajhi.transferIn.3",
+      "message" : "حوالة محلية واردة بـSR 7600\nلـ6121\nمن1806;خالد سعد العمري\n26/12/2 14:41",
+      "receivedAt" : "2026-12-02T11:40:32Z"
+    },
+    {
+      "expected" : {
+        "account" : "1806",
+        "amount" : "7900",
+        "counterparty" : "KHALID SAA****",
+        "counterpartyAccount" : "6121",
+        "currency" : "SAR",
+        "kind" : "transferOut",
+        "occurredAt" : "2026-12-02T11:40:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "d360.transferOut.4",
+      "message" : "حوالة محلية صادرة\n ‏من : ****1806‏\n‏مبلغ: SAR 7,900.00‏\n‏إلى: KHALID SAA****‏\n‏الحساب: ****6121 - AlRajhi Bank‏\n‏في: 2026-12-02 14:40‏",
+      "receivedAt" : "2026-12-02T11:40:25Z"
+    },
+    {
+      "expected" : {
+        "amount" : "7003",
+        "counterparty" : "إضافة أموال لحسابك",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-12-02T12:50:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "stc-bank.transferIn.1",
+      "message" : "إضافة أموال لحسابك\nبـ:7003 ر.س\nعبر:*tion\nفي:2026-12-02 15:50",
+      "receivedAt" : "2026-12-02T12:50:23Z"
+    },
+    {
+      "expected" : {
+        "account" : "1921",
+        "amount" : "5",
+        "card" : "4019",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "laundry alnoor east",
+        "occurredAt" : "2026-12-06T10:48:05Z",
+        "outcome" : "transaction"
+      },
+      "format" : "vision-bank.purchase.1",
+      "message" : "شراء عبر نقاط البيع (محلي - دولي) - أبل باي\nمن:laundry alnoor east\nبمبلغ:5.00 SAR\nنوع البطاقة:مدى\nرقم البطاقة: ****4019\nرقم حساب البطاقة: ****1921\nالتاريخ: 06/12/2026 13:48:05\nالموقع: SAU, RIYADH CITY",
+      "receivedAt" : "2026-12-06T10:48:13Z"
+    },
+    {
+      "expected" : {
+        "account" : "9498",
+        "amount" : "30",
+        "balance" : "1018",
+        "currency" : "SAR",
+        "kind" : "cardPaymentReceived",
+        "merchant" : "بطاقة إئتمانية: تأكيد السداد",
+        "occurredAt" : "2026-12-06T10:52:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "albilad.cardPaymentReceived.1",
+      "message" : "بطاقة إئتمانية: تأكيد السداد\nبطاقة: **9498;\nمبلغ: 30.00 SAR\nرصيد: 1018.00 SAR\nفي: 2026-12-06 13:52",
+      "receivedAt" : "2026-12-06T10:52:44Z"
+    },
+    {
+      "expected" : {
+        "amount" : "700",
+        "currency" : "SAR",
+        "kind" : "deposit",
+        "merchant" : "شحن محفظة",
+        "occurredAt" : "2026-12-06T20:37:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma-pay.deposit.1",
+      "message" : "شحن محفظة عبر Apple Pay\nمبلغ: 700 ريال\nفي: 2026-12-07 23:37",
+      "receivedAt" : "2026-12-06T20:37:38Z"
+    },
+    {
+      "expected" : {
+        "account" : "6233",
+        "amount" : "41.49",
+        "counterparty" : "KHALID SAAD ALOMARI",
+        "currency" : "SAR",
+        "kind" : "transferIn",
+        "occurredAt" : "2026-12-06T20:38:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma-pay.transferIn.1",
+      "message" : "حوالة واردة محلية عبر مصرف الإنماء\nمبلغ: 41.49 SAR\nمن: KHALID SAAD ALOMARI\nحساب: **6233\nفي: 2026-12-07 23:38",
+      "receivedAt" : "2026-12-06T20:38:41Z"
+    },
+    {
+      "expected" : {
+        "amount" : "504.47",
+        "currency" : "SAR",
+        "kind" : "billPayment",
+        "merchant" : "السعودية للطاقة",
+        "occurredAt" : "2026-12-06T20:42:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma-pay.billPayment.1",
+      "message" : "سداد فاتورة\nبمبلغ 504.47 SAR\nإلى السعودية للطاقة\nالخدمة:POST\nرقم الفاتورة: 10007359685\nبتاريخ 2026-12-340 23:42",
+      "receivedAt" : "2026-12-06T20:43:05Z"
+    },
+    {
+      "expected" : {
+        "account" : "7746",
+        "amount" : "20",
+        "balance" : "80",
+        "card" : "8820",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "Tiqmo",
+        "occurredAt" : "2026-12-06T20:51:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma-pay.purchase.1",
+      "message" : "شراء عبر الإنترنت\nبطاقة: **8820 VISA\nمبلغ: 20 SAR\nحساب: **7746\nلدى: Tiqmo\nفي: 2026-12-06 23:51\nالرصيد المتبقي: ريال 80",
+      "receivedAt" : "2026-12-06T20:53:20Z"
+    },
+    {
+      "expected" : {
+        "amount" : "50",
+        "currency" : "SAR",
+        "kind" : "deposit",
+        "merchant" : "إضافة الأموال عبر Apple Pay",
+        "occurredAt" : "2026-12-06T20:56:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "urpay.deposit.1",
+      "message" : "إضافة الأموال عبر Apple Pay\nمبلغ:50 SR\nبطاقة: Mada - 3699\nإلى: urpay\n6-12-2026 23:56",
+      "receivedAt" : "2026-12-06T20:56:08Z"
+    },
+    {
+      "expected" : {
+        "account" : "7746",
+        "amount" : "50",
+        "balance" : "30",
+        "card" : "3699",
+        "currency" : "SAR",
+        "kind" : "purchase",
+        "merchant" : "URPAY",
+        "occurredAt" : "2026-12-06T20:56:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "alinma-pay.purchase.2",
+      "message" : "شراء عبر الإنترنت\nبطاقة: **3699 MADA\nمبلغ: 50 SAR\nحساب: **7746\nلدى: URPAY\nفي: 2026-12-06 23:56\nالرصيد المتبقي: ريال 30",
+      "receivedAt" : "2026-12-06T20:56:31Z"
+    },
+    {
+      "expected" : {
+        "account" : "035",
+        "amount" : "30",
+        "currency" : "SAR",
+        "kind" : "deposit",
+        "merchant" : "تغذية بطاقة إنجاز",
+        "occurredAt" : "2026-12-06T20:59:00Z",
+        "outcome" : "transaction"
+      },
+      "format" : "albilad.deposit.1",
+      "message" : "تغذية بطاقة إنجاز\nعبر: ECOM\nالمبلغ: 30.00 SAR\nرقم الحساب: xx035 \nالتاريخ: 2026-12-06 23:59",
+      "receivedAt" : "2026-12-06T20:59:59Z"
+    }
+  ],
+  "templates" : [
+    {
+      "bankID" : "alrajhi",
+      "id" : "alrajhi.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*حوالة\\s+داخلية\\s+مبلغ:\\s*(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+الى:\\s*(?<account>[0-9]+)\\s+من:\\s*(?<name>.+?)\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alrajhi",
+      "id" : "alrajhi.transferOut.1",
+      "kind" : "transferOut",
+      "pattern" : "\\A\\s*(?<name>حوالة\\s+بين\\s+حساباتك)\\s+مبلغ:\\s*(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+من:\\s*(?<accountFrom>[0-9]+)\\s+الى:\\s*(?<accountTo>[0-9]+)\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "d360",
+      "channel" : "wallet",
+      "id" : "d360.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*(?<name>اضافة\\s+باستخدام\\s+آبل\\s+باى)\\s+مبلغ:\\s*(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+بطاقة:\\s*\\*+(?<accountFrom>[0-9]+)\\s+-\\s+mada\\s+إلى:\\s*\\*+(?<accountTo>[0-9]+)\\s+في:\\s*(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "id" : "alinma.declined.1",
+      "kind" : "other",
+      "notTransaction" : "declined",
+      "pattern" : "\\A\\s*(?<phrase>رصيد\\s+البطاقة\\s+\\*+[0-9][0-9,.]*\\s+لا\\s+يكفي\\s+لإتمام)(?=\\s|\\z)[\\s\\S]*\\z",
+      "sampleStatesAmount" : true
+    },
+    {
+      "bankID" : "d360",
+      "id" : "d360.transferOut.1",
+      "kind" : "transferOut",
+      "pattern" : "\\A\\s*حوالة\\s+محلية\\s+صادرة\\s+من\\s+:\\s+\\*+(?<accountFrom>[0-9]+)\\s+مبلغ:\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+إلى:\\s+(?<name>.+?)\\s+الحساب:\\s+\\*+(?<accountTo>[0-9]+)\\s+-\\s+AL\\s+INMA\\s+BANK\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "id" : "alinma.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*حوالة\\s+واردة\\s+محلية\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+من\\s+(?<name>.+?)\\s+\\*+\\s+حساب\\s+\\*+(?<accountTo>[0-9]+)\\s+في\\s+(?<time>[0-9]+:[0-9]+)\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s*\\z"
+    },
+    {
+      "balanceSide" : "to",
+      "bankID" : "alinma",
+      "id" : "alinma.cardPayment.1",
+      "kind" : "cardPayment",
+      "ownTransfer" : true,
+      "pattern" : "\\A\\s*تم\\s+(?<name>.+?)\\s+\\*+(?<accountTo>[0-9]+)\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+حساب\\s+\\*+(?<accountFrom>[0-9]+)\\s+في\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+حد\\s+الصرف\\s+المتبقي\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s*\\z"
+    },
+    {
+      "bankID" : "alrajhi",
+      "id" : "alrajhi.purchase.1",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*تحويل\\s+الى\\s+حساب\\s+دراهم\\s+من:\\s*(?<accountFrom>[0-9]+)\\s+مبلغ:\\s*(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+الى:\\s*(?<name>.+?)\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "albilad",
+      "id" : "albilad.purchase.1",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*مشتريات\\s+إنترنت\\s+بطاقة:\\s+\\*+(?<card>[0-9]+);\\s+الإئتمانية,\\s+مبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+رقم\\s+الحساب:\\s+xx[0-9][0-9,.]*\\s+لدى:\\s+(?<name>.+?)\\s+رصيد:\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+في:\\s+:\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "id" : "alinma.purchase.1",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+إنترنت\\s+ApplePay\\s+ب\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+بطاقة\\s+ائتمانية\\s+\\*+(?<card>[0-9]+)\\s+لدى\\s+(?<name>.+?)\\s+في\\s+(?<time>[0-9]+:[0-9]+)\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+رصيد\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "channel" : "inStore",
+      "id" : "alinma.purchase.2",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+POS-ApplePay\\s+ب\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+بطاقة\\s+ائتمانية\\s+\\*+(?<card>[0-9]+)\\s+لدى\\s+(?<name>.+?)\\s+\\*+\\s+في\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+الرصيد\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "id" : "alinma.purchase.3",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+عبر\\s+نقاط\\s+بيع\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+بطاقة\\s+(?<accountFrom>[0-9]+)\\*+\\s+مدى-\\s+ApplePay\\s+من\\s+(?<name>.+?)\\s+في\\s+(?<time>[0-9]+:[0-9]+)\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "channel" : "inStore",
+      "id" : "alinma.purchase.4",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+POS-ApplePay\\s+ب\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+بطاقة\\s+ائتمانية\\s+\\*+(?<card>[0-9]+)\\s+لدى\\s+(?<name>.+?)\\s+في\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+الرصيد\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s*\\z"
+    },
+    {
+      "bankID" : "alrajhi",
+      "channel" : "wallet",
+      "id" : "alrajhi.purchase.2",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+انترنت\\s+ب\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+عبر\\s+(?<card>[0-9]+);\\s*مدى-ابل\\s+باي\\s+من\\s+(?<account>[0-9]+)\\s+ل\\s+(?<name>.+?)\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "barq",
+      "id" : "barq.purchase.1",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+إنترنت\\s+فيزا\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+رصيد\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+لدى\\s+(?<name>.+?)\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "id" : "alinma.purchase.6",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+إنترنت\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+بطاقة\\s+(?<card>[0-9]+)\\*+\\s+مدى-ApplePay\\s+حساب\\s+\\*+(?<account>[0-9]+)\\s+من\\s+(?<name>.+?)\\s+في\\s+(?<time>[0-9]+:[0-9]+)\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "barq",
+      "channel" : "wallet",
+      "id" : "barq.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*(?<name>إضافة\\s+اموال)\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+البطاقة:\\s+\\*+(?<accountFrom>[0-9]+)\\s+,\\s+ابل\\s+باي\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "barq",
+      "id" : "barq.transferOut.1",
+      "kind" : "transferOut",
+      "pattern" : "\\A\\s*(?<name>حوالة\\s+صادرة\\s+محلية)\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+رسوم\\s+(?<fee>[0-9][0-9,]*(?:\\.[0-9]+)?)(?<feeCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+لحساب\\s+(?<accountTo>[0-9]+)\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "anb",
+      "id" : "anb.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*حوالة\\s+واردة:\\s+من\\s+(?<name>.+?)\\s+من:\\s*\\*+(?<accountFrom>[0-9]+)\\s+مبلغ:\\s*(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+إلى:\\s*\\*+(?<accountTo>[0-9]+)\\s+في:\\s*(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "anb",
+      "channel" : "atm",
+      "id" : "anb.withdrawal.1",
+      "kind" : "withdrawal",
+      "pattern" : "\\A\\s*(?<name>سحب:\\s+نقدي\\s+طارئ)\\s+صراف\\s+الي\\s+رقم\\s+امر\\s+السحب:\\s+[0-9][0-9,.]*\\*+\\s+من:\\s+(?<account>[0-9]+)\\*+\\s+مبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alrajhi",
+      "id" : "alrajhi.transferIn.2",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*حوالة\\s+داخلية\\s+واردة\\s+ب\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+ل\\s+(?<accountTo>[0-9]+)\\s+من\\s+[0-9][0-9,.]*;\\s*(?<name>.+?)\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "albilad",
+      "id" : "albilad.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*حوالة\\s+واردة\\s+محلية\\s+عبر:\\s*DBAK\\s+من:\\s*(?<name>.+?)\\s+من\\s+حساب:\\s*(?<accountFrom>[0-9]+)\\s+إلى:\\s*(?<accountTo>[0-9]+)\\s+مبلغ:\\s*(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+في:\\s*(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "channel" : "inStore",
+      "id" : "alinma.purchase.7",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+POS\\\\SamsungPay\\s+ب\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+بطاقة\\s+\\*+(?<card>[0-9]+)\\s+من\\s+(?<name>.+?)\\s+في\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+رصيد\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "id" : "alinma.governmentPayment.1",
+      "kind" : "governmentPayment",
+      "pattern" : "\\A\\s*(?<name>تجديد\\s+رخصة\\s+سير\\s+المركبة)\\s+المركبات\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+في\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "d360",
+      "id" : "d360.transferOut.2",
+      "kind" : "transferOut",
+      "pattern" : "\\A\\s*(?<name>تحويل\\s+بين\\s+حساباتك)\\s+من:\\s+\\*+(?<accountFrom>[0-9]+)\\s+المبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+إلى:\\s+\\*+(?<accountTo>[0-9]+)\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "d360",
+      "id" : "d360.transferOut.3",
+      "kind" : "transferOut",
+      "pattern" : "\\A\\s*حوالة\\s+محلية\\s+صادرة\\s+من\\s+:\\s+\\*+(?<accountFrom>[0-9]+)\\s+مبلغ:\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+إلى:\\s+(?<name>.+?)\\s+الحساب:\\s+\\*+(?<accountTo>[0-9]+)\\s+-\\s+BANK\\s+AL\\s+BILAD\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "neo",
+      "id" : "neo.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*حوالة\\s+واردة\\s+محلية\\s+إيداع\\s+في\\s+حساب:\\s+(?<accountTo>[0-9]+)\\*+\\s+القيمة:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+من:\\s+(?<name>.+?)\\s+مصرف\\s+ARAB\\s+NATIONAL\\s+BANK\\s+من\\s+حساب\\s+\\*+(?<accountFrom>[0-9]+)\\s+في\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+الرقم\\s+مرجعي:\\s+[0-9][0-9,.]*SAARNBARNB[0-9][0-9,.]*B[0-9][0-9,.]*\\s*\\z"
+    },
+    {
+      "balanceSide" : "to",
+      "bankID" : "neo",
+      "id" : "neo.cardPayment.1",
+      "kind" : "cardPayment",
+      "ownTransfer" : true,
+      "pattern" : "\\A\\s*سداد\\s+بطاقة\\s+مسبقة\\s+الدفع\\s+من\\s+حساب\\s+\\*+(?<accountFrom>[0-9]+)\\s+الى\\s+بطاقة\\s+\\*+(?<accountTo>[0-9]+)\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+في\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+الرصيد\\s+المتبقي\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s*\\z"
+    },
+    {
+      "bankID" : "neo",
+      "channel" : "wallet",
+      "id" : "neo.purchase.1",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+إنترنت\\s+\\(Apple\\s+Pay\\)\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+بطاقة\\s+مسبقة\\s+الدفع\\s+\\*+(?<card>[0-9]+)\\s+من\\s+(?<name>.+?)\\s+التاريخ\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+الرصيد\\s+المتبقي\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s*\\z"
+    },
+    {
+      "bankID" : "neo",
+      "id" : "neo.purchase.2",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+إنترنت\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+بطاقة\\s+مسبقة\\s+الدفع\\s+\\*+(?<card>[0-9]+)\\s+من\\s+(?<name>.+?)\\s+التاريخ\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+الرصيد\\s+المتبقي\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "id" : "alinma.salary.1",
+      "kind" : "salary",
+      "pattern" : "\\A\\s*تم\\s+(?<name>.+?)\\s+مبلغ\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+ل\\s+حساب\\s+\\*+(?<account>[0-9]+)\\s+في\\s+(?<time>[0-9]+:[0-9]+)\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma",
+      "id" : "alinma.transferOut.1",
+      "kind" : "transferOut",
+      "pattern" : "\\A\\s*حوالة\\s+صادرة\\s+داخلية\\s+مبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+ل\\s+(?<name>.+?)\\s+لحساب\\s+\\*+(?<accountTo>[0-9]+)\\s+في\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alrajhi",
+      "id" : "alrajhi.transferIn.3",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*حوالة\\s+محلية\\s+واردة\\s+ب\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+ل\\s+(?<accountTo>[0-9]+)\\s+من\\s+(?<accountFrom>[0-9]+);\\s*(?<name>.+?)\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "d360",
+      "id" : "d360.transferOut.4",
+      "kind" : "transferOut",
+      "pattern" : "\\A\\s*حوالة\\s+محلية\\s+صادرة\\s+من\\s+:\\s+\\*+(?<accountFrom>[0-9]+)\\s+مبلغ:\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+إلى:\\s+(?<name>.+?)\\s+الحساب:\\s+\\*+(?<accountTo>[0-9]+)\\s+-\\s+AlRajhi\\s+Bank\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "stc-bank",
+      "id" : "stc-bank.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*(?<name>إضافة\\s+أموال\\s+لحسابك)\\s+ب:\\s*(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+عبر:\\s*\\*+tion\\s+في:\\s*(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "vision-bank",
+      "channel" : "wallet",
+      "id" : "vision-bank.purchase.1",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+عبر\\s+نقاط\\s+البيع\\s+\\(محلي\\s+-\\s+دولي\\)\\s+-\\s+أبل\\s+باي\\s+من:\\s*(?<name>.+?)\\s+بمبلغ:\\s*(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+نوع\\s+البطاقة:\\s*مدى\\s+رقم\\s+البطاقة:\\s+\\*+(?<card>[0-9]+)\\s+رقم\\s+حساب\\s+البطاقة:\\s+\\*+(?<account>[0-9]+)\\s+التاريخ:\\s+(?<date>[0-9]+\\/[0-9]+\\/[0-9]+)\\s+(?<time>[0-9]+:[0-9]+:[0-9]+)\\s+الموقع:\\s+SAU,\\s+RIYADH\\s+CITY\\s*\\z"
+    },
+    {
+      "bankID" : "albilad",
+      "id" : "albilad.cardPaymentReceived.1",
+      "kind" : "cardPaymentReceived",
+      "pattern" : "\\A\\s*(?<name>بطاقة\\s+إئتمانية:\\s+تأكيد\\s+السداد)\\s+بطاقة:\\s+\\*+(?<accountTo>[0-9]+);\\s+مبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+رصيد:\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma-pay",
+      "channel" : "wallet",
+      "id" : "alinma-pay.deposit.1",
+      "kind" : "deposit",
+      "pattern" : "\\A\\s*(?<name>شحن\\s+محفظة)\\s+عبر\\s+Apple\\s+Pay\\s+مبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma-pay",
+      "id" : "alinma-pay.transferIn.1",
+      "kind" : "transferIn",
+      "pattern" : "\\A\\s*حوالة\\s+واردة\\s+محلية\\s+عبر\\s+مصرف\\s+الإنماء\\s+مبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+من:\\s+(?<name>.+?)\\s+حساب:\\s+\\*+(?<accountFrom>[0-9]+)\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma-pay",
+      "id" : "alinma-pay.billPayment.1",
+      "kind" : "billPayment",
+      "pattern" : "\\A\\s*سداد\\s+فاتورة\\s+بمبلغ\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+إلى\\s+(?<name>.+?)\\s+الخدمة:\\s*POST\\s+رقم\\s+الفاتورة:\\s+[0-9][0-9,.]*\\s+بتاريخ\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma-pay",
+      "channel" : "online",
+      "id" : "alinma-pay.purchase.1",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+عبر\\s+الإنترنت\\s+بطاقة:\\s+\\*+(?<card>[0-9]+)\\s+VISA\\s+مبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+حساب:\\s+\\*+(?<account>[0-9]+)\\s+لدى:\\s+(?<name>.+?)\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+الرصيد\\s+المتبقي:\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s*\\z"
+    },
+    {
+      "bankID" : "urpay",
+      "channel" : "wallet",
+      "id" : "urpay.deposit.1",
+      "kind" : "deposit",
+      "pattern" : "\\A\\s*(?<name>إضافة\\s+الأموال\\s+عبر\\s+Apple\\s+Pay)\\s+مبلغ:\\s*(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+بطاقة:\\s+Mada\\s+-\\s+[0-9][0-9,.]*\\s+إلى:\\s+urpay\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    },
+    {
+      "bankID" : "alinma-pay",
+      "channel" : "online",
+      "id" : "alinma-pay.purchase.2",
+      "kind" : "purchase",
+      "pattern" : "\\A\\s*شراء\\s+عبر\\s+الإنترنت\\s+بطاقة:\\s+\\*+(?<card>[0-9]+)\\s+MADA\\s+مبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+حساب:\\s+\\*+(?<account>[0-9]+)\\s+لدى:\\s+(?<name>.+?)\\s+في:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s+الرصيد\\s+المتبقي:\\s+(?<balanceCurrency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+(?<balance>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s*\\z"
+    },
+    {
+      "bankID" : "albilad",
+      "id" : "albilad.deposit.1",
+      "kind" : "deposit",
+      "pattern" : "\\A\\s*(?<name>تغذية\\s+بطاقة\\s+إنجاز)\\s+عبر:\\s+ECOM\\s+المبلغ:\\s+(?<amount>[0-9][0-9,]*(?:\\.[0-9]+)?)\\s+(?<currency>[Ss][Aa][Rr]|S\\.R\\.?|SR|ريال\\s?سعودي|ريال|ر\\.\\s?س\\.?|رس|﷼|⃁|دولار(?:\\s?[اأ]مريكي)?|يورو|درهم(?:\\s?[اإ]ماراتي)?|جنيه\\s?استرليني|\\$|€|£|[A-Z]{3})\\s+رقم\\s+الحساب:\\s+xx(?<account>[0-9]+)\\s+التاريخ:\\s+(?<date>[0-9]+-[0-9]+-[0-9]+)\\s+(?<time>[0-9]+:[0-9]+)\\s*\\z"
+    }
+  ],
+  "version" : 4
+}
